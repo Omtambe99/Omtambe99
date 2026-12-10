@@ -47,12 +47,7 @@ I engineer **scalable backend systems, real-time architectures, and deterministi
 
 ---
 
-### 🚀 Featured Engineering Projects
 
-| Project | What It Does | Tech Stack | Links |
-| :--- | :--- | :--- | :--- |
-| **🍔 Zatpat Food** | Real-time hyperlocal food delivery platform with a **300m Neighbor Batch engine**, shared group carts, multi-vendor sub-order orchestration, and **45+ secured APIs** with Token Bucket rate limiting. | `Node.js` `Express` `MongoDB (2dsphere)` `Socket.io` `React` `Redux Toolkit` `Leaflet.js` `Razorpay` | [Code](https://github.com/Omtambe99/Zatpat_food_delivery) • [Live](https://zatpat-food-delivery.vercel.app/) |
-| **🤖 Interview Buddy** | AI-powered interview prep & ATS resume builder using **Google Gemini + Zod** for deterministic JSON outputs, **Puppeteer** headless PDF rendering, and hybrid JWT + MongoDB token blacklisting. | `Node.js` `Express` `MongoDB` `Google Gemini` `Zod` `Puppeteer` `Docker` | [Code](https://github.com/Omtambe99/Interview_Buddy) • [Live](https://interview-buddy-8k6c.vercel.app/register) |
 
 ---
 
